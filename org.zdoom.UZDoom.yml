@@ -46,11 +46,20 @@ modules:
       - type: git
         url: https://github.com/UZDoom/UZDoom
         tag: x-flathub-beta
-        commit: 688d77b49776730c14b4ccdc5b32507daadbd717
+        commit: f7b7f0cf83c31f1d8a5ea4c183612077518fa9d1
         disable-shallow-clone: true
         x-checker-data:
           type: git
           tag-pattern: (x-flathub-beta)
+      - type: archive
+        url: https://github.com/kthohr/gcem/archive/refs/tags/v1.18.0.tar.gz
+        sha256: 8e71a9f5b62956da6c409dda44b483f98c4a98ae72184f3aa4659ae5b3462e61
+        dest: libraries/ZMusic/thirdparty/fluidsynth/gcem
+        x-checker-data:
+          type: anitya
+          project-id: 385675
+          stable-only: true
+          url-template: https://github.com/kthohr/gcem/archive/refs/tags/v$version.tar.gz
     post-install:
       - desktop-file-edit --set-key=Name --set-value="UZDoom Beta" /app/share/applications/${FLATPAK_ID}.desktop
       - sed -i '/<mime-type type="application\/x-doom-wad">/,/<\/mime-type>/d' /app/share/mime/packages/${FLATPAK_ID}-mime.xml
