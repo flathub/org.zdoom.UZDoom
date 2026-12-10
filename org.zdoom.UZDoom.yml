@@ -46,7 +46,7 @@ modules:
       - type: git
         url: https://github.com/UZDoom/UZDoom
         tag: x-flathub-beta
-        commit: 688d77b49776730c14b4ccdc5b32507daadbd717
+        commit: f7b7f0cf83c31f1d8a5ea4c183612077518fa9d1
         disable-shallow-clone: true
         x-checker-data:
           type: git
