@@ -45,8 +45,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/UZDoom/UZDoom
-        tag: 5.0.4
-        commit: 404d4f7050cc1eee0d93653918c8e9eb0d47f0d4
+        tag: 5.0.5
+        commit: ae1f58895484f9ffa302e037b446a4b3a82a8b10
         disable-shallow-clone: true
         x-checker-data:
           type: git
